@@ -1,0 +1,57 @@
+{
+  "dataset": "BBC 文本（5 类新闻，去重后 2126 条）",
+  "method": "PyTorch TextCNN（Embedding + 多尺度 Conv1d + MaxPool + FC）",
+  "best_plan": "优化模型",
+  "best_accuracy": 0.9404388714733543,
+  "best_f1_macro": 0.9367635041424341,
+  "baseline_accuracy": 0.8683385579937304,
+  "configs": {
+    "基线模型": {
+      "embed_dim": 64,
+      "kernel_sizes": [
+        3,
+        4,
+        5
+      ],
+      "num_filters": 50,
+      "dropout": 0.5,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "epochs": 20
+    },
+    "优化模型": {
+      "embed_dim": 128,
+      "kernel_sizes": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "num_filters": 100,
+      "dropout": 0.3,
+      "lr": 0.002,
+      "weight_decay": 0.0001,
+      "batch_size": 32,
+      "epochs": 20
+    }
+  },
+  "metrics": {
+    "基线模型": {
+      "accuracy": 0.8683385579937304,
+      "precision_macro": 0.8660714285714286,
+      "recall_macro": 0.8641746864007434,
+      "f1_macro": 0.863740847016763,
+      "epochs": 20.0,
+      "best_val_acc": 0.8526645768025078
+    },
+    "优化模型": {
+      "accuracy": 0.9404388714733543,
+      "precision_macro": 0.938671861033703,
+      "recall_macro": 0.9355643258093647,
+      "f1_macro": 0.9367635041424341,
+      "epochs": 20.0,
+      "best_val_acc": 0.9435736677115988
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "best_model": "K近邻(KNN)",
+  "best_accuracy": 0.9397777777777778,
+  "unsupervised_accuracy": 0.6242222222222222,
+  "unsupervised_ARI": 0.48912352761469985,
+  "unsupervised_silhouette": 0.23078722833044388,
+  "metrics": {
+    "逻辑回归(LR)": {
+      "accuracy": 0.9353333333333333,
+      "precision_macro": 0.6476927830940719,
+      "recall_macro": 0.5694047363668213,
+      "f1_macro": 0.595244520508241,
+      "precision_weighted": 0.927197936060114,
+      "recall_weighted": 0.9353333333333333,
+      "f1_weighted": 0.9303857574068891
+    },
+    "支持向量机(SVM)": {
+      "accuracy": 0.9368888888888889,
+      "precision_macro": 0.8611138508106327,
+      "recall_macro": 0.5454417052251536,
+      "f1_macro": 0.5941992453853879,
+      "precision_weighted": 0.9303933074727462,
+      "recall_weighted": 0.9368888888888889,
+      "f1_weighted": 0.9284892696210203
+    },
+    "随机森林(RF)": {
+      "accuracy": 0.9375555555555556,
+      "precision_macro": 0.7101835074487954,
+      "recall_macro": 0.5045196254035564,
+      "f1_macro": 0.5514536350959696,
+      "precision_weighted": 0.9287857703450282,
+      "recall_weighted": 0.9375555555555556,
+      "f1_weighted": 0.9254050027048752
+    },
+    "梯度提升(GBDT)": {
+      "accuracy": 0.9293333333333333,
+      "precision_macro": 0.6396926586492138,
+      "recall_macro": 0.5014621833440069,
+      "f1_macro": 0.540439548526839,
+      "precision_weighted": 0.9188118057438724,
+      "recall_weighted": 0.9293333333333333,
+      "f1_weighted": 0.9197891103553854
+    },
+    "K近邻(KNN)": {
+      "accuracy": 0.9397777777777778,
+      "precision_macro": 0.6525921798627101,
+      "recall_macro": 0.5352592042576406,
+      "f1_macro": 0.5736479439520267,
+      "precision_weighted": 0.9280799747522025,
+      "recall_weighted": 0.9397777777777778,
+      "f1_weighted": 0.9308019623912215
+    },
+    "决策树(DT)": {
+      "accuracy": 0.9006666666666666,
+      "precision_macro": 0.5374509972380603,
+      "recall_macro": 0.5125607506211056,
+      "f1_macro": 0.5226525546044336,
+      "precision_weighted": 0.8977537280228322,
+      "recall_weighted": 0.9006666666666666,
+      "f1_weighted": 0.8984026296135917
+    },
+    "朴素贝叶斯(NB)": {
+      "accuracy": 0.8824444444444445,
+      "precision_macro": 0.47692928330453255,
+      "recall_macro": 0.5487883943247736,
+      "f1_macro": 0.4936936062681849,
+      "precision_weighted": 0.9211424278948307,
+      "recall_weighted": 0.8824444444444445,
+      "f1_weighted": 0.8985800113386077
+    }
+  },
+  "best_optimized_accuracy": 0.9406666666666667,
+  "best_optimized_plan": "特征选择(k=60)"
+}
